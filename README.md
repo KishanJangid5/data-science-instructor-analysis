@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# Instructor Effectiveness Analysis
 
 
@@ -260,3 +261,7 @@ GitHub: \[KishanJangid5](https://github.com/KishanJangid5)
 
 This project was developed as a beginner-level Data Science learning project to demonstrate practical data analysis, machine learning fundamentals, and business-oriented problem-solving.
 
+=======
+# instructor-effectiveness-analysis
+An end-to-end beginner data science project analyzing instructor effectiveness using student performance, engagement, completion, and feedback metrics.
+>>>>>>> 4066a9c30265013b29a26f4a9ce9f145a91bdad0
