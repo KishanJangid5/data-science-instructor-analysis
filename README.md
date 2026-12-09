@@ -1,267 +1,349 @@
-<<<<<<< HEAD
-\# Instructor Effectiveness Analysis
-
-
-
-An end-to-end beginner-level Data Science and Machine Learning project that analyzes instructor effectiveness using student performance, engagement, course completion, and feedback metrics.
-
-
-
-\## Project Overview
-
-
-
-The objective of this project is to analyze instructor performance indicators, develop a composite effectiveness score, categorize instructors into performance tiers, and apply a machine learning classification model.
-
-
-
-The analysis explores how learner completion, academic improvement, engagement, and feedback-related indicators contribute to instructor performance.
-
-
-
-\## Project Objectives
-
-
-
-\- Understand and explore instructor performance data.
-
-\- Perform data inspection and preprocessing.
-
-\- Conduct Exploratory Data Analysis (EDA).
-
-\- Develop a composite instructor effectiveness score.
-
-\- Segment instructors into Low, Medium, and High effectiveness categories.
-
-\- Build a Random Forest classification model.
-
-\- Evaluate model performance and examine feature importance.
-
-\- Generate business insights and discuss analytical limitations.
-
-
-
-\## Dataset Description
-
-
-
-The dataset contains 2,000 records and 12 columns, covering:
-
-
-
-\- 120 instructors
-
-\- 25 courses
-
-\- 2,000 unique batches
-
-
-
-\### Key Performance Indicators
-
-
-
-\- Completion rate
-
-\- Average score improvement
-
-\- Average quiz score
-
-\- Dropout rate
-
-\- Average watch time
-
-\- Assignment submission rate
-
-\- Forum activity rate
-
-\- Average feedback score
-
-\- Feedback response rate
-
-
-
-\## Tools and Technologies
-
-
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Scikit-learn
-
-\- Jupyter Notebook
-
-\- Microsoft Excel
-
-
-
-\## Project Workflow
-
-
-
-1\. Data loading and inspection
-
-2\. Data quality checks
-
-3\. Exploratory Data Analysis
-
-4\. Metric normalization
-
-5\. Composite effectiveness score calculation
-
-6\. Instructor performance segmentation
-
-7\. Random Forest classification
-
-8\. Model evaluation using train-test split and cross-validation
-
-9\. Feature importance analysis
-
-10\. Business insights and recommendations
-
-
-
-\## Model Results
-
-
-
-The Random Forest classification model achieved:
-
-
+ <div align="center">
+
+# 📊 Instructor Effectiveness Analysis
+
+### An End-to-End Data Science & Machine Learning Project
+
+**Analyzing instructor performance through student engagement, academic outcomes, course completion, and feedback metrics — transforming raw data into meaningful insights.**
+
+<p>
+  <img src="https://img.shields.io/badge/Project-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Data Science"/>
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-2EA44F?style=for-the-badge" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Notebook-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</p>
+
+<p>
+  <a href="https://github.com/KishanJangid5/instructor-effectiveness-analysis">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github&logoColor=white" alt="GitHub Repository"/>
+  </a>
+  <a href="https://github.com/KishanJangid5">
+    <img src="https://img.shields.io/badge/GitHub-Kishan%20Jangid-181717?style=flat&logo=github&logoColor=white" alt="GitHub Profile"/>
+  </a>
+</p>
+
+</div>
+
+---
+
+## 📌 About This Project
+
+Welcome to my **Instructor Effectiveness Analysis** project!
+
+This project focuses on evaluating instructor effectiveness using a dataset containing student performance, engagement, completion, and feedback indicators.
+
+The objective is to explore instructor performance patterns, develop a composite effectiveness score, classify instructors into performance categories, and extract actionable business insights using Data Science and Machine Learning techniques.
+
+The project demonstrates an end-to-end analytical workflow, from data exploration and preprocessing to model evaluation and reporting.
+
+## 🎯 Project Objectives
+
+| Objective | Description |
+|:---|:---|
+| Data Understanding | Inspect the dataset and understand its structure |
+| Data Cleaning | Perform data quality checks and preprocessing |
+| Exploratory Analysis | Identify patterns and relationships between performance indicators |
+| Score Development | Create a composite instructor effectiveness score |
+| Performance Segmentation | Categorize instructors into Low, Medium, and High effectiveness tiers |
+| Machine Learning | Build a Random Forest classification model |
+| Model Evaluation | Evaluate performance using test data and cross-validation |
+| Business Insights | Translate analytical findings into recommendations |
+
+## 📂 Dataset Overview
+
+The project uses an Excel dataset containing **2,000 records and 12 columns**.
+
+| Dataset Attribute | Details |
+|:---|:---|
+| Total Records | 2,000 |
+| Total Columns | 12 |
+| Instructors | 120 |
+| Courses | 25 |
+| Batch Records | 2,000 |
+| File Format | Excel (`.xlsx`) |
+
+### 📈 Key Performance Indicators
+
+- Completion Rate
+- Average Score Improvement
+- Average Quiz Score
+- Dropout Rate
+- Average Watch Time
+- Assignment Submission Rate
+- Forum Activity Rate
+- Average Feedback Score
+- Feedback Response Rate
+
+## 🧠 Analytical Areas
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🔹 Data Analysis</h3>
+      <ul>
+        <li>Data inspection</li>
+        <li>Missing-value checks</li>
+        <li>Descriptive statistics</li>
+        <li>Exploratory Data Analysis</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>🔹 Performance Evaluation</h3>
+      <ul>
+        <li>Metric normalization</li>
+        <li>Composite score calculation</li>
+        <li>Effectiveness segmentation</li>
+        <li>Performance comparison</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔹 Machine Learning</h3>
+      <ul>
+        <li>Random Forest Classifier</li>
+        <li>Train-test evaluation</li>
+        <li>Cross-validation</li>
+        <li>Feature importance</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>🔹 Business Insights</h3>
+      <ul>
+        <li>Performance indicators</li>
+        <li>Engagement analysis</li>
+        <li>Improvement opportunities</li>
+        <li>Data-driven recommendations</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## ⚙️ Technology Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
+
+| Technology | Purpose |
+|:---|:---|
+| Python | Core programming language |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning and model evaluation |
+| Jupyter Notebook | Interactive analysis |
+| Microsoft Excel | Dataset storage |
+
+## 🔄 Project Workflow
+
+The following diagram illustrates the analytical pipeline used in this project.
+
+```mermaid
+flowchart TD
+    A["📁 Load Excel Dataset"] --> B["🔍 Data Inspection"]
+    B --> C["🧹 Data Quality Checks"]
+    C --> D["📊 Exploratory Data Analysis"]
+    D --> E["⚙️ Data Preprocessing"]
+    E --> F["📐 Metric Normalization"]
+    F --> G["🎯 Composite Effectiveness Score"]
+    G --> H["📊 Performance Segmentation"]
+    H --> I["🤖 Random Forest Classifier"]
+    I --> J["📈 Model Evaluation"]
+    J --> K["🔎 Feature Importance"]
+    K --> L["💡 Business Insights"]
+```
+
+## 📊 Machine Learning Results
+
+A Random Forest classification model was developed to classify instructors into effectiveness categories.
+
+### Model Performance
 
 | Evaluation Metric | Result |
+|:---|---:|
+| Test Accuracy | **87.50%** |
+| 5-Fold Cross-Validation Accuracy | **86.67%** |
+| Cross-Validation Standard Deviation | **5.53 percentage points** |
 
-|---|---:|
+### Feature Importance
 
-| Test accuracy | 87.5% |
+The most influential features identified in the analysis included:
 
-| 5-fold cross-validation accuracy | 86.67% |
+| Feature | Importance |
+|:---|---:|
+| Completion Rate | 32.85% |
+| Low Dropout Score | 22.22% |
+| Feedback Response Rate | 14.44% |
+| Average Score Improvement | 10.68% |
+| Average Quiz Score | 7.64% |
 
-| Cross-validation standard deviation | 5.53 percentage points |
+*Feature importance values represent the model's relative importance scores.*
 
+## ⚠️ Important Methodological Note
 
+The effectiveness categories are generated using a composite score based on the same performance indicators supplied to the classification model.
 
-The model's most influential features included completion rate, dropout-related score, and feedback response rate.
+Consequently, the model learns to reproduce the constructed categories. The reported accuracy should **not** be interpreted as proof that the model independently predicts real-world instructor effectiveness.
 
+Other limitations include preprocessing before the train-test split and possible differences in course difficulty, learner characteristics, and batch composition.
 
+Future validation should use an independently defined outcome and a preprocessing pipeline fitted only on training data.
 
-\## Important Methodological Note
-
-
-
-The effectiveness categories are derived from a composite score constructed using the same performance indicators supplied to the classification model.
-
-
-
-Therefore, the model learns to reproduce the constructed categories. Its accuracy should not be interpreted as proof that it independently predicts real-world instructor effectiveness.
-
-
-
-The analysis also has limitations related to preprocessing before the train-test split and potential differences in course difficulty, learner characteristics, and batch composition.
-
-
-
-\## Repository Structure
-
-
+## 📁 Repository Structure
 
 ```text
-
 instructor-effectiveness-analysis/
-
 │
-
-├── README.md
-
-├── notebooks/
-
-│   └── instructor\_effectiveness\_analysis.ipynb
-
-├── data/
-
-│   └── instructor\_effectiveness\_dataset\_2000\_rows.xlsx
-
-├── reports/
-
-│   └── project\_findings.md
-
-└── requirements.txt
-
+├── 📂 data/
+│   └── instructor_effectiveness_dataset_2000_rows.xlsx
+│
+├── 📂 notebooks/
+│   └── instructor_effectiveness_analysis.ipynb
+│
+├── 📂 reports/
+│   └── project_findings.md
+│
+├── 📄 README.md
+│
+└── 📄 requirements.txt
 ```
 
+## 🚀 How to Run This Project
 
+Follow these steps to run the project on your local machine.
 
-\## How to Run the Project
-
-
-
-1\. Clone or download this repository.
-
-2\. Install the required Python libraries using:
-
-
+### 1. Clone the Repository
 
 ```bash
-
-pip install -r requirements.txt
-
+git clone https://github.com/KishanJangid5/instructor-effectiveness-analysis.git
 ```
 
+### 2. Navigate to the Project Directory
 
+```bash
+cd instructor-effectiveness-analysis
+```
 
-3\. Open Jupyter Notebook or JupyterLab.
+### 3. Install Dependencies
 
-4\. Open `notebooks/instructor\_effectiveness\_analysis.ipynb`.
+```bash
+pip install -r requirements.txt
+```
 
-5\. Run the notebook cells sequentially.
+### 4. Launch Jupyter Notebook
 
+```bash
+jupyter notebook
+```
 
+### 5. Open the Analysis Notebook
 
-Ensure the dataset is available in the `data` directory and update the notebook's dataset path if necessary.
+Navigate to:
 
+```text
+notebooks/instructor_effectiveness_analysis.ipynb
+```
 
+Make sure the notebook loads the dataset from:
 
-\## Future Improvements
+```text
+data/instructor_effectiveness_dataset_2000_rows.xlsx
+```
 
+Run the notebook cells sequentially to reproduce the analysis.
 
+## 📖 Explore Project Files
 
-\- Use a separate, independently defined effectiveness outcome for model validation.
+<details>
+<summary><b>📓 View Jupyter Notebook</b></summary>
 
-\- Perform preprocessing within a machine learning pipeline to prevent data leakage.
+The notebook contains the complete analysis workflow, including data inspection, exploratory analysis, preprocessing, effectiveness scoring, classification, and model evaluation.
 
-\- Explore additional machine learning algorithms.
+[Open the Analysis Notebook](notebooks/instructor_effectiveness_analysis.ipynb)
 
-\- Investigate instructor performance across different course types.
+</details>
 
-\- Include more learner-level and course-level information.
+<details>
+<summary><b>📊 View Dataset</b></summary>
 
-\- Evaluate model fairness and reliability before real-world use.
+The Excel dataset contains 2,000 records used for instructor performance analysis.
 
+[Explore the Dataset](data/instructor_effectiveness_dataset_2000_rows.xlsx)
 
+</details>
 
-\## Author
+<details>
+<summary><b>📝 View Project Findings</b></summary>
 
+The findings report summarizes analytical observations, model results, feature importance, business questions, limitations, and recommendations.
 
+[Read Project Findings](reports/project_findings.md)
 
-\*\*Kishan Jangid\*\*
+</details>
 
+## 💡 Key Learning Outcomes
 
+Through this project, I gained practical experience in:
 
-GitHub: \[KishanJangid5](https://github.com/KishanJangid5)
+- Working with structured datasets using Python.
+- Performing data cleaning and exploratory analysis.
+- Applying statistical and visualization techniques.
+- Developing composite performance indicators.
+- Building and evaluating a classification model.
+- Understanding feature importance.
+- Interpreting model results and analytical limitations.
+- Communicating findings through technical documentation.
 
+## 🔮 Future Improvements
 
+- Implement preprocessing using Scikit-learn pipelines.
+- Explore additional classification algorithms.
+- Validate results using an independently defined target variable.
+- Investigate instructor performance across different course types.
+- Include more learner-level and course-level information.
+- Evaluate model fairness and reliability.
+- Develop an interactive dashboard using Power BI or Streamlit.
 
-\---
+## 👨‍💻 About Me
 
+<div align="center">
 
+### Kishan Jangid
 
-This project was developed as a beginner-level Data Science learning project to demonstrate practical data analysis, machine learning fundamentals, and business-oriented problem-solving.
+**Aspiring Data Engineer | Python | SQL | Data Analytics**
 
-=======
-# instructor-effectiveness-analysis
-An end-to-end beginner data science project analyzing instructor effectiveness using student performance, engagement, completion, and feedback metrics.
->>>>>>> 4066a9c30265013b29a26f4a9ce9f145a91bdad0
+MCA Student at MIT-WPU, Pune
+
+I am passionate about Data Science, Data Analytics, SQL, Python, and database technologies. I enjoy building practical projects, solving analytical problems, and continuously improving my technical skills through hands-on learning.
+
+<p>
+  <a href="https://github.com/KishanJangid5">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/kishanjangid/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+**⭐ If you find this project interesting, consider giving it a star!**
+
+*Turning data into insights, one project at a time.*
+
+### 🚀 Learn. Analyze. Build. Improve.
+
+</div>
